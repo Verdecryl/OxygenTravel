@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/StartingScreen.unity
+    guid: 9b76e8a1e544a3341b9e862ddb22fc7e
+  - enabled: 1
+    path: Assets/Scenes/FirstScene.unity
+    guid: 282f1e03476ab7a439bf0478020b1588
+  - enabled: 1
+    path: Assets/Scenes/SecondScene.unity
+    guid: 5ab39f0b0cb16d945913ffd76a64cb7e
+  - enabled: 1
+    path: Assets/Scenes/ThirdScene.unity
+    guid: bcc76d2db48dcfc4faedcb3a8207e7a4
+  - enabled: 1
+    path: Assets/Scenes/FourthScene.unity
+    guid: 8db126c5316ef884682cd00e1ed4f371
+  - enabled: 1
+    path: Assets/Scenes/FifthScene.unity
+    guid: da909dbdc911ab547a98b7d1bb60f6f4
+  - enabled: 1
+    path: Assets/Scenes/Sixth.unity
+    guid: 728b449a306eeda42ad33b46525fafa8
+  - enabled: 1
+    path: Assets/Scenes/Seven.unity
+    guid: bb2410422b475f141b3fd00a98b6a686
+  - enabled: 1
+    path: Assets/Scenes/Eight.unity
+    guid: b3c9b4038f40cad42ad50d4fa8ec0b70
+  - enabled: 1
+    path: Assets/Scenes/Nine.unity
+    guid: 035e437fdceedee45bafba554c39c4ed
+  - enabled: 1
+    path: Assets/Scenes/Ten.unity
+    guid: f6aeb24cbdc06db41be1a2d6481f537e
+  - enabled: 1
+    path: Assets/Scenes/Eleven.unity
+    guid: 2337bb77c97449642b70c8b68a6e5424
+  - enabled: 1
+    path: Assets/Scenes/Twelve.unity
+    guid: 8c9dece6b64fdd7458098e2ce9d47e97
+  - enabled: 1
+    path: Assets/Scenes/Thirteen.unity
+    guid: 0b4e3a3a4f4a38b448d8c97b81c6218b
+  - enabled: 1
+    path: Assets/Scenes/EndScreen.unity
+    guid: 8d0e5ee49727ad940b56de936ef02e58
+  m_configObjects: {}
